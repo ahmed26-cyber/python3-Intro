@@ -1,2 +1,4 @@
-git config --global user.name "ahmed26-cyber"
-git config --global user.email "ahmed.id@gmail.com"# python3-Intro
+# Python 3 dasar
+
+projek belajar dasar pemrograman python 3 di HSI Boarding School Purwerjo
+
