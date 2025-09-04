@@ -1,0 +1,11 @@
+{
+    "judul": "Rukun Islam",
+    "jumlah": 5,
+    "rukun": ["syahadat, shalat, zakat, puasa, haji"],
+    "status_kawin": false,
+    "status_jomblo": true,
+    "info":{
+        "halaman":200,
+        "rating": 9.5
+    }
+}
